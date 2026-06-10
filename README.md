@@ -1,6 +1,6 @@
-# Agora Agents Hackathon
+# Arc Agents
 
-Starter project space for the Agora agent hackathon using the Arc Agent SDK (App Kit) and Arc testnet.
+Starter project space for building agents using the Arc Agent SDK (App Kit) and Arc testnet.
 
 ## Quick start
 

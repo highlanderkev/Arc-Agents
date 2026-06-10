@@ -21,9 +21,13 @@
     "test": "tsc -p tsconfig.test.json && find dist-test/test -type f -name '*.test.js' -print0 | xargs -0 node --test"
   },
   "dependencies": {
-    "@circle-fin/adapter-viem-v2": "^1.11.0",
-    "@circle-fin/app-kit": "^1.5.1",
+    "@circle-fin/adapter-viem-v2": "^1.11.2",
+    "@circle-fin/app-kit": "^1.7.0",
     "dotenv": "^17.4.2",
-    "viem": "^2.49.3"
+    "viem": "^2.52.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.20",
+    "typescript": "^5.9.3"
   }
 }

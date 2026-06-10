@@ -1,28 +1,34 @@
-# Agora Agents Hackathon
+# Arc Agents
 
-Starter project space for the Agora agent hackathon using the Arc Agent SDK (App Kit) and Arc testnet.
+Starter project space for building agents using the Arc Agent SDK (App Kit) and Arc testnet.
 
 ## Quick start
 
 Requires Node.js 20.18.0 or newer.
 
-1. Install dependencies:
+1. Install root dependencies:
 
    ```bash
    npm install
    ```
 
-2. Create your environment file:
+2. (Optional) Install UI dependencies (required for `npm run dev:ui` / `npm test`):
+
+   ```bash
+   npm --prefix packages/ui install
+   ```
+
+3. Create your environment file:
 
    ```bash
    cp .env.example .env
    ```
 
-3. Update `.env` with:
+4. Update `.env` with:
    - `PRIVATE_KEY`: wallet private key for testnet usage
    - `KIT_KEY`: Arc/Circle kit key
 
-4. Run the Arc testnet starter flow:
+5. Run the Arc testnet starter flow:
 
    ```bash
    npm start
@@ -37,8 +43,9 @@ Requires Node.js 20.18.0 or newer.
 - `npm run build:ts`: builds shared package and root/test TS outputs
 
 This starter uses:
-- Arc Agent SDK App Kit: `@circle-fin/app-kit`
-- Viem adapter: `@circle-fin/adapter-viem-v2`
+- Arc Agent SDK App Kit: `@circle-fin/app-kit@^1.7.0`
+- Viem adapter: `@circle-fin/adapter-viem-v2@^1.11.2`
+- Viem client: `viem@^2.52.2`
 - Arc testnet chain: `Arc_Testnet`
 - Arc testnet explorer: https://testnet.arcscan.app/
 

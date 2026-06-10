@@ -12,7 +12,7 @@ Requires Node.js 20.18.0 or newer.
    npm install
    ```
 
-2. Install UI dependencies:
+2. (Optional) Install UI dependencies (required for `npm run dev:ui` / `npm test`):
 
    ```bash
    npm --prefix packages/ui install
